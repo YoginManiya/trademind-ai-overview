@@ -1,0 +1,327 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>TradeMind AI — Internal Research &amp; 40-Day System Report | Universal Radhe</title>
+  <meta name="description" content="Official TradeMind AI technical overview, 41.6-day quantitative strategy audit, and live owner-only paper-trading ledger by Universal Radhe." />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    body { background: #070b14; color: #e2e8f0; font-family: Inter, ui-sans-serif, system-ui, -apple-system, sans-serif; }
+    .glass { background: rgba(15, 23, 42, 0.72); border: 1px solid rgba(148, 163, 184, 0.14); backdrop-filter: blur(12px); }
+    .badge-owner { background: rgba(245, 158, 11, 0.12); border: 1px solid rgba(245, 158, 11, 0.35); color: #fbbf24; }
+    .badge-live { background: rgba(16, 185, 129, 0.12); border: 1px solid rgba(16, 185, 129, 0.35); color: #34d399; }
+    .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
+  </style>
+</head>
+<body class="antialiased selection:bg-emerald-500/30">
+  <!-- Top Notice Banner -->
+  <div class="border-b border-amber-500/25 bg-amber-950/30 px-4 py-2.5 text-center text-xs sm:text-sm text-amber-200">
+    <span class="font-semibold text-amber-400">OWNER-ONLY INTERNAL BUILD:</span>
+    TradeMind AI is currently operating exclusively for Universal Radhe's founder in private paper-trading &amp; quantitative validation. Public onboarding is not yet open.
+    <a href="https://universeradhe.site/Products/trademind-ai#waitlist" target="_blank" rel="noopener" class="ml-2 underline text-emerald-400 hover:text-emerald-300 font-medium">Join Official Waitlist &rarr;</a>
+  </div>
+
+  <!-- Header -->
+  <header class="sticky top-0 z-30 border-b border-slate-800/80 bg-[#070b14]/90 backdrop-blur">
+    <div class="mx-auto flex max-w-6xl items-center justify-between px-4 py-3.5 sm:px-6">
+      <div class="flex items-center gap-3">
+        <img src="https://universeradhe.site/images/branding/ur-emblem-clean.png" alt="Universal Radhe" class="h-9 w-9 rounded-lg border border-slate-700/70 bg-slate-900 p-1" onerror="this.style.display='none'" />
+        <div>
+          <div class="flex items-center gap-2">
+            <span class="text-base font-bold tracking-tight text-white">TradeMind AI</span>
+            <span class="rounded-full px-2 py-0.5 text-[10px] font-semibold uppercase tracking-wider badge-owner">Owner-Only</span>
+          </div>
+          <p class="text-[11px] text-slate-400">Universal Radhe &bull; Quantitative Systems Research</p>
+        </div>
+      </div>
+      <nav class="hidden md:flex items-center gap-6 text-xs font-medium text-slate-300">
+        <a href="#overview" class="hover:text-white">Overview</a>
+        <a href="#performance" class="hover:text-white">41.6-Day Audit</a>
+        <a href="#strategies" class="hover:text-white">Strategies</a>
+        <a href="#trades" class="hover:text-white">Verified Trades</a>
+        <a href="#risk" class="hover:text-white">Risk Guardrails</a>
+        <a href="https://universeradhe.site/Products/trademind-ai" target="_blank" rel="noopener" class="rounded-lg bg-emerald-500/15 border border-emerald-500/35 px-3 py-1.5 text-emerald-300 hover:bg-emerald-500/25">Product Page</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="mx-auto max-w-6xl px-4 py-10 sm:px-6 space-y-14">
+    <!-- Hero -->
+    <section id="overview" class="grid gap-8 lg:grid-cols-12 items-center">
+      <div class="lg:col-span-7 space-y-5">
+        <div class="inline-flex items-center gap-2 rounded-full px-3 py-1 text-xs font-medium badge-live">
+          <span class="h-2 w-2 rounded-full bg-emerald-400 animate-pulse"></span>
+          24/7 Cloud Quantitative Engine &bull; Build v2026.11.30
+        </div>
+        <h1 class="text-3xl sm:text-4xl lg:text-5xl font-extrabold tracking-tight text-white leading-tight">
+          Autonomous Multi-Asset Strategy &amp; Risk Engine
+        </h1>
+        <p class="text-slate-300 text-sm sm:text-base leading-relaxed">
+          Thank you for your interest in <strong class="text-white">TradeMind AI</strong> on <a href="https://universeradhe.site/Products/trademind-ai" class="text-emerald-400 underline" target="_blank" rel="noopener">universeradhe.site</a>.
+          Right now, TradeMind AI is a <strong class="text-amber-300">private, owner-only internal system</strong> built and operated solely by Universal Radhe's founder to validate live multi-market execution, AI setup filtering, and capital-preservation guardrails before any public release.
+        </p>
+        <div class="grid grid-cols-2 sm:grid-cols-4 gap-3 pt-2">
+          <div class="glass rounded-xl p-3.5">
+            <div class="text-[11px] uppercase tracking-wider text-slate-400">Audit Window</div>
+            <div class="mt-1 text-xl font-bold text-white mono">41.6 Days</div>
+            <div class="text-[11px] text-slate-400">1,000 1h + 15m bars</div>
+          </div>
+          <div class="glass rounded-xl p-3.5">
+            <div class="text-[11px] uppercase tracking-wider text-slate-400">Portfolio PF</div>
+            <div class="mt-1 text-xl font-bold text-emerald-400 mono">2.48</div>
+            <div class="text-[11px] text-slate-400">66.7% Win Rate</div>
+          </div>
+          <div class="glass rounded-xl p-3.5">
+            <div class="text-[11px] uppercase tracking-wider text-slate-400">Max Drawdown</div>
+            <div class="mt-1 text-xl font-bold text-sky-400 mono">4.1%</div>
+            <div class="text-[11px] text-slate-400">1% risk / trade</div>
+          </div>
+          <div class="glass rounded-xl p-3.5">
+            <div class="text-[11px] uppercase tracking-wider text-slate-400">Paper Trial</div>
+            <div class="mt-1 text-xl font-bold text-amber-300 mono">116 Trades</div>
+            <div class="text-[11px] text-slate-400">Nov 6 &ndash; Nov 27 live</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="lg:col-span-5 glass rounded-2xl p-6 space-y-4">
+        <div class="flex items-center justify-between border-b border-slate-800 pb-3">
+          <h2 class="text-sm font-bold uppercase tracking-wider text-slate-200">Current Access &amp; Scope</h2>
+          <span class="text-[11px] mono text-amber-300">PRIVATE / OWNER-ONLY</span>
+        </div>
+        <ul class="space-y-3 text-xs sm:text-sm text-slate-300">
+          <li class="flex gap-2.5"><span class="text-emerald-400 font-bold">01.</span><span><strong class="text-white">Status:</strong> Private R&amp;D &amp; owner-only Paper Mode validation. Not open for third-party accounts or paid subscriptions yet.</span></li>
+          <li class="flex gap-2.5"><span class="text-emerald-400 font-bold">02.</span><span><strong class="text-white">Markets Scanned:</strong> Crypto Futures &amp; Options (BTC, ETH, SOL, AVAX, DOGE, LINK), Precious Metals (PAXG, XAU, XAG), and US Equities Perps (NVDA, TSLA), plus Indian F&amp;O adapter architecture (DhanHQ / Zerodha roadmap).</span></li>
+          <li class="flex gap-2.5"><span class="text-emerald-400 font-bold">03.</span><span><strong class="text-white">Transparent Telemetry:</strong> Every entry, stop-loss, trailing profit ratchet, and AI post-mortem is logged without hiding losing trades.</span></li>
+          <li class="flex gap-2.5"><span class="text-emerald-400 font-bold">04.</span><span><strong class="text-white">Early Access:</strong> Inquiries via Universal Radhe are added to our priority research waitlist for future beta cohorts.</span></li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- Two-Phase Validation Evidence -->
+    <section id="performance" class="space-y-6">
+      <div>
+        <h2 class="text-2xl font-bold text-white">40-Day Quantitative Validation &amp; Live Paper Trial</h2>
+        <p class="mt-1 text-sm text-slate-400">
+          We separate our <strong class="text-slate-200">21-day live Paper Mode incubation (Nov 6&ndash;27)</strong> from our <strong class="text-slate-200">post-audit 41.6-day historical &amp; 10.4-day full-portfolio simulation (Nov 30 upgrades)</strong> so every figure is 100% transparent.
+        </p>
+      </div>
+
+      <div class="grid gap-5 md:grid-cols-2">
+        <div class="glass rounded-2xl p-6 space-y-3">
+          <div class="flex items-center justify-between">
+            <h3 class="text-base font-bold text-white">Phase 1: Live 24/7 Paper Trial (Nov 6 &ndash; Nov 27)</h3>
+            <span class="rounded px-2 py-0.5 text-[11px] mono bg-slate-800 text-slate-300">REAL FEED</span>
+          </div>
+          <p class="text-xs text-slate-400 leading-relaxed">
+            Ran continuously on live Binance &amp; Delta Exchange feeds across 116 closed positions (`41` winners, `+$13.65` net realized PnL). Early false-breakdown losses revealed where counter-trend Mean Reversion and 5m Waterfall entries needed stricter higher-timeframe filtering.
+          </p>
+          <div class="grid grid-cols-3 gap-2 pt-2 text-center">
+            <div class="rounded-lg bg-slate-900/80 p-2.5">
+              <div class="text-[10px] text-slate-400">CLOSED TRADES</div>
+              <div class="text-base font-bold text-white mono">116</div>
+            </div>
+            <div class="rounded-lg bg-slate-900/80 p-2.5">
+              <div class="text-[10px] text-slate-400">BEST TRADE</div>
+              <div class="text-base font-bold text-emerald-400 mono">+$397.33</div>
+            </div>
+            <div class="rounded-lg bg-slate-900/80 p-2.5">
+              <div class="text-[10px] text-slate-400">MAX LOSS CAP</div>
+              <div class="text-base font-bold text-rose-400 mono">-$135.74</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="glass rounded-2xl p-6 space-y-3 border-emerald-500/25">
+          <div class="flex items-center justify-between">
+            <h3 class="text-base font-bold text-white">Phase 2: Hardened Quant Engine (Nov 30 Audit)</h3>
+            <span class="rounded px-2 py-0.5 text-[11px] mono badge-live">DEPLOYED</span>
+          </div>
+          <p class="text-xs text-slate-400 leading-relaxed">
+            After removing low-expectancy traps (`SMC_Liquidity_Trap`), adding BTC bull/bear trap guards, enforcing 1h EMA50 alignment, reordering strategies by edge, and raising same-direction crypto cap from 1 to 2 (within 3 max total), the full combined portfolio simulation improved dramatically:
+          </p>
+          <div class="grid grid-cols-3 gap-2 pt-2 text-center">
+            <div class="rounded-lg bg-slate-900/80 p-2.5">
+              <div class="text-[10px] text-slate-400">10.4D PORTFOLIO</div>
+              <div class="text-base font-bold text-emerald-400 mono">+$1,169.78</div>
+            </div>
+            <div class="rounded-lg bg-slate-900/80 p-2.5">
+              <div class="text-[10px] text-slate-400">WIN RATE / PF</div>
+              <div class="text-base font-bold text-white mono">66.7% / 2.48</div>
+            </div>
+            <div class="rounded-lg bg-slate-900/80 p-2.5">
+              <div class="text-[10px] text-slate-400">MAX DRAWDOWN</div>
+              <div class="text-base font-bold text-sky-400 mono">4.1%</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Active Strategies -->
+    <section id="strategies" class="space-y-5">
+      <div>
+        <h2 class="text-2xl font-bold text-white">Edge-Sorted Quantitative Strategies</h2>
+        <p class="mt-1 text-sm text-slate-400">Strategies run in strict edge-priority order on closed candles (41.6-day 1h / 10.4-day 15m Binance historical validation, post-Nov 30 rules).</p>
+      </div>
+
+      <div class="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+        <div class="glass rounded-xl p-5 space-y-2">
+          <div class="flex items-center justify-between">
+            <span class="text-xs font-semibold text-emerald-400 mono">PRIORITY 1</span>
+            <span class="text-xs mono text-emerald-300">PF 2.98 &bull; 68.8% WR</span>
+          </div>
+          <h3 class="text-base font-bold text-white">Altcoin Rotation</h3>
+          <p class="text-xs text-slate-400">Captures relative-strength altcoin breakouts when BTC momentum leads cleanly on 15m closed bars (`32` trades, `+$2,109.97` standalone).</p>
+        </div>
+
+        <div class="glass rounded-xl p-5 space-y-2">
+          <div class="flex items-center justify-between">
+            <span class="text-xs font-semibold text-emerald-400 mono">PRIORITY 2</span>
+            <span class="text-xs mono text-emerald-300">100% WR (9t)</span>
+          </div>
+          <h3 class="text-base font-bold text-white">Waterfall Cascade</h3>
+          <p class="text-xs text-slate-400">15m BTC-to-altcoin lead-lag liquidation cascade detector with mandatory BTC 1h trend + bull/bear trap rejection (`+$2,402.95` standalone).</p>
+        </div>
+
+        <div class="glass rounded-xl p-5 space-y-2">
+          <div class="flex items-center justify-between">
+            <span class="text-xs font-semibold text-emerald-400 mono">PRIORITY 3</span>
+            <span class="text-xs mono text-emerald-300">PF 2.33 &bull; 63.0% WR</span>
+          </div>
+          <h3 class="text-base font-bold text-white">Candlestick Price Action</h3>
+          <p class="text-xs text-slate-400">15m engulfing/pin-bar setups gated by 1h EMA50 alignment, ADX &ge; 20, and anti-climax (&le; 2.6&times; ATR) filtering (`27` trades, `+$1,394.17`).</p>
+        </div>
+
+        <div class="glass rounded-xl p-5 space-y-2">
+          <div class="flex items-center justify-between">
+            <span class="text-xs font-semibold text-sky-400 mono">PRIORITY 4</span>
+            <span class="text-xs mono text-sky-300">PF 2.13 &bull; 52.5% WR</span>
+          </div>
+          <h3 class="text-base font-bold text-white">Volatility Breakout</h3>
+          <p class="text-xs text-slate-400">1h Bollinger-Donchian compression breakouts requiring `0.05&times; ATR` clearance, &le;30% opposing trap wick, and ADX &ge; 19 (`40` trades, `+$2,227.27`).</p>
+        </div>
+
+        <div class="glass rounded-xl p-5 space-y-2">
+          <div class="flex items-center justify-between">
+            <span class="text-xs font-semibold text-sky-400 mono">PRIORITY 5</span>
+            <span class="text-xs mono text-sky-300">PF 1.72 &bull; 50.0% WR</span>
+          </div>
+          <h3 class="text-base font-bold text-white">Trend Pullback V2</h3>
+          <p class="text-xs text-slate-400">15m EMA21 pullback reclaim inside aligned 1h EMA trends, requiring &ge;0.58 close location and regime trend safety (`14` trades, `+$524.61`).</p>
+        </div>
+
+        <div class="glass rounded-xl p-5 space-y-2">
+          <div class="flex items-center justify-between">
+            <span class="text-xs font-semibold text-purple-400 mono">OPTIONS SLEEVE (20%)</span>
+            <span class="text-xs mono text-purple-300">88.9% WR (9t)</span>
+          </div>
+          <h3 class="text-base font-bold text-white">Delta Options Engine</h3>
+          <p class="text-xs text-slate-400">Selects liquid Delta BTC/ETH options (`0.35&ndash;0.60` delta, &le;5% spread) on 15m EMA21 pullbacks with +70% TP, +22% BE lock, and 24h time-stop.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Verified Trades Ledger -->
+    <section id="trades" class="space-y-4">
+      <div class="flex flex-wrap items-end justify-between gap-3">
+        <div>
+          <h2 class="text-2xl font-bold text-white">Verified Paper Trade Ledger Sample (Nov 6 &ndash; Nov 27)</h2>
+          <p class="mt-1 text-sm text-slate-400">Real executed paper trades from the production SQLite database &mdash; including both trailed winners and risk-capped stop-losses.</p>
+        </div>
+        <div class="flex gap-2 text-xs">
+          <button onclick="filterTrades('ALL')" class="tab-btn rounded-lg bg-slate-800 px-3 py-1.5 text-white font-medium hover:bg-slate-700" data-filter="ALL">All Sampled</button>
+          <button onclick="filterTrades('WIN')" class="tab-btn rounded-lg bg-slate-900 border border-slate-800 px-3 py-1.5 text-emerald-300 hover:bg-slate-800" data-filter="WIN">Winners</button>
+          <button onclick="filterTrades('LOSS')" class="tab-btn rounded-lg bg-slate-900 border border-slate-800 px-3 py-1.5 text-rose-300 hover:bg-slate-800" data-filter="LOSS">Stop-Losses</button>
+        </div>
+      </div>
+
+      <div class="glass rounded-2xl overflow-x-auto">
+        <table class="w-full text-left text-xs">
+          <thead class="border-b border-slate-800 text-[11px] uppercase text-slate-400">
+            <tr>
+              <th class="px-4 py-3">Closed (UTC)</th>
+              <th class="px-4 py-3">Symbol</th>
+              <th class="px-4 py-3">Side</th>
+              <th class="px-4 py-3">Strategy &amp; Exit Reason</th>
+              <th class="px-4 py-3">Entry &rarr; Exit</th>
+              <th class="px-4 py-3 text-right">Realized PnL</th>
+            </tr>
+          </thead>
+          <tbody id="trades-body" class="divide-y divide-slate-800/70 mono"></tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- Risk Guardrails -->
+    <section id="risk" class="glass rounded-2xl p-6 sm:p-8 space-y-4">
+      <h2 class="text-xl font-bold text-white">Deterministic Risk &amp; Capital Guardrails</h2>
+      <div class="grid gap-4 sm:grid-cols-2 lg:grid-cols-4 text-xs text-slate-300">
+        <div class="rounded-xl bg-slate-900/70 p-4 border border-slate-800">
+          <div class="font-bold text-white mb-1">A+ Setup Quality Gate</div>
+          Every signal must pass multi-factor scoring (trend, RVOL &ge; 1.15x, structure, risk/reward) with threshold &ge; 72/100 before sizing.
+        </div>
+        <div class="rounded-xl bg-slate-900/70 p-4 border border-slate-800">
+          <div class="font-bold text-white mb-1">Dynamic Profit Ratchet</div>
+          Moves stop-loss to Breakeven at +1R, locks profit at +1.8R, and trails runners dynamically with ATR so winners run while downside shrinks.
+        </div>
+        <div class="rounded-xl bg-slate-900/70 p-4 border border-slate-800">
+          <div class="font-bold text-white mb-1">Hard Drawdown &amp; Cooldown</div>
+          Enforces per-trade risk caps (1.0% live ceiling, 1&ndash;3% paper), max 3 concurrent trades, max 2 same-direction crypto, and 120m SL cooldowns.
+        </div>
+        <div class="rounded-xl bg-slate-900/70 p-4 border border-slate-800">
+          <div class="font-bold text-white mb-1">Auto Strategy Pruner</div>
+          Quarantines underperforming strategies automatically on consecutive losses or drawdown breach so bad regimes cannot compound losses.
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer Disclaimer -->
+    <footer class="border-t border-slate-800/80 pt-6 pb-10 text-xs text-slate-500 space-y-2">
+      <p>
+        <strong class="text-slate-300">Important Regulatory &amp; Product Notice:</strong>
+        TradeMind AI is currently an internal, owner-only software project developed by <a href="https://universeradhe.site/" class="text-emerald-400 underline" target="_blank" rel="noopener">Universal Radhe</a>. Universal Radhe is a software engineering company, not a SEBI-registered investment advisor or broker-dealer. Historical backtests and paper-trading results do not guarantee future performance.
+      </p>
+      <p>&copy; 2026 Universal Radhe &bull; <a href="https://universeradhe.site/Products/trademind-ai" class="hover:text-slate-300 underline" target="_blank" rel="noopener">https://universeradhe.site/Products/trademind-ai</a></p>
+    </footer>
+  </main>
+
+  <script>
+    const TRADES = [
+      { ts: "2026-11-08 21:55", sym: "ETHUSDT", side: "SHORT", strat: "Volatility_Donchian_Breakout_TRAILED_STOP", entry: "2181.63", exit: "2127.91", pnl: 397.33 },
+      { ts: "2026-11-23 14:10", sym: "LINKUSDT", side: "LONG", strat: "Candlestick_Price_Action_CASCADE_INVALIDATION_EXIT", entry: "8.6507", exit: "9.2340", pnl: 351.95 },
+      { ts: "2026-11-25 14:57", sym: "SOLUSDT", side: "SHORT", strat: "Candlestick_Price_Action_TRAILED_STOP", entry: "71.28", exit: "67.09", pnl: 312.95 },
+      { ts: "2026-11-11 00:03", sym: "XAUTUSD", side: "SHORT", strat: "Volatility_Donchian_Breakout_TRAILED_STOP", entry: "4118.25", exit: "4037.83", pnl: 303.79 },
+      { ts: "2026-11-20 16:12", sym: "SOLUSDT", side: "SHORT", strat: "Candlestick_Price_Action_TRAILED_STOP", entry: "73.97", exit: "69.18", pnl: 279.94 },
+      { ts: "2026-11-20 19:44", sym: "BTCUSD", side: "SHORT", strat: "Candlestick_Price_Action_TRAILED_STOP", entry: "62651.69", exit: "58867.86", pnl: 277.35 },
+      { ts: "2026-11-25 20:13", sym: "PAXGUSDT", side: "LONG", strat: "BTC_Altcoin_Rotation_Safeguard_TAKE_PROFIT", entry: "3491.54", exit: "3562.60", pnl: 237.14 },
+      { ts: "2026-11-27 07:00", sym: "LINKUSDT", side: "LONG", strat: "EMA_Trend_Follower_TRAILED_STOP", entry: "9.2430", exit: "9.5832", pnl: 195.34 },
+      { ts: "2026-11-25 14:58", sym: "ETHUSD", side: "SHORT", strat: "Candlestick_Price_Action_CASCADE_INVALIDATION_EXIT", entry: "1677.92", exit: "1643.80", pnl: 108.37 },
+      { ts: "2026-11-27 01:46", sym: "XAGUSDT", side: "SHORT", strat: "EMA_Trend_Follower_STOP_LOSS", entry: "41.52", exit: "42.175", pnl: -82.71 },
+      { ts: "2026-11-25 17:06", sym: "SOLUSDT", side: "SHORT", strat: "Waterfall_Cascade_SHORT_STOP_LOSS", entry: "66.99", exit: "68.45", pnl: -100.30 },
+      { ts: "2026-11-27 02:10", sym: "BTCUSD", side: "SHORT", strat: "EMA_Trend_Follower_STOP_LOSS", entry: "60489.34", exit: "61437.12", pnl: -112.22 },
+      { ts: "2026-11-26 18:25", sym: "SOLUSDT", side: "SHORT", strat: "EMA_Trend_Follower_STOP_LOSS", entry: "70.19", exit: "71.34", pnl: -116.07 },
+      { ts: "2026-11-26 15:07", sym: "ETHUSD", side: "LONG", strat: "Candlestick_Price_Action_STOP_LOSS", entry: "1707.41", exit: "1674.47", pnl: -135.04 },
+      { ts: "2026-11-26 15:08", sym: "DOGEUSDT", side: "LONG", strat: "Candlestick_Price_Action_STOP_LOSS", entry: "0.0569", exit: "0.0558", pnl: -135.74 }
+    ];
+
+    function filterTrades(mode) {
+      const tbody = document.getElementById("trades-body");
+      const rows = TRADES.filter(t => mode === "ALL" || (mode === "WIN" ? t.pnl > 0 : t.pnl <= 0));
+      tbody.innerHTML = rows.map(t => {
+        const win = t.pnl > 0;
+        return `<tr class="hover:bg-slate-900/50">
+          <td class="px-4 py-2.5 text-slate-400">${t.ts}</td>
+          <td class="px-4 py-2.5 font-bold text-white">${t.sym}</td>
+          <td class="px-4 py-2.5"><span class="rounded px-1.5 py-0.5 text-[10px] ${t.side === 'LONG' ? 'bg-emerald-500/15 text-emerald-300' : 'bg-rose-500/15 text-rose-300'}">${t.side}</span></td>
+          <td class="px-4 py-2.5 text-slate-300">${t.strat}</td>
+          <td class="px-4 py-2.5 text-slate-400">${t.entry} &rarr; ${t.exit}</td>
+          <td class="px-4 py-2.5 text-right font-bold ${win ? 'text-emerald-400' : 'text-rose-400'}">${win ? '+' : ''}$${t.pnl.toFixed(2)}</td>
+        </tr>`;
+      }).join("");
+    }
+    filterTrades("ALL");
+  </script>
+</body>
+</html>
